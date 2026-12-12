@@ -6,7 +6,7 @@
 
 <!-- ───────────── Typing intro (readme-typing-svg) ───────────── -->
 <p align="center">
-  <a href="https://github.com/Tobias Haugseng Larsen">
+  <a href="https://github.com/TobsenTobiasTobbi">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=640&lines=Systems+programming+in+C%2C+C%2B%2B+%26+Rust;Functional+thinking+with+Haskell;Backends+in+Go%2C+Python+%26+SQL;Apps+with+Dart+%26+the+web+stack" alt="typing intro"/>
   </a>
 </p>
